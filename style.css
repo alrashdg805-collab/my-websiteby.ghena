@@ -1,0 +1,214 @@
+/* ===== إعدادات عامة ===== */
+html {
+  scroll-behavior: smooth;
+}
+
+section {
+  scroll-margin-top: 120px; /* لضبط النزول بسبب الهيدر sticky */
+}
+
+body{
+  margin:0;
+  font-family:Arial, sans-serif;
+  background:#f2ede3;
+  color:#704505;
+}
+
+h1,h2,h3{
+  margin:0;
+}
+
+/* ===== الهيدر ===== */
+header{
+  background:#704505;
+  color:white;
+  padding:20px 30px;
+  position:sticky;
+  top:0;
+  z-index:1000;
+}
+
+header .header-container{
+  display:flex;
+  align-items:center;
+  justify-content:space-between;
+  flex-wrap:wrap;
+  gap:20px;
+}
+
+header img{
+  width:150px;
+  height:150px;
+  object-fit:cover;
+  border-radius:0;
+}
+
+header .header-right{
+  display:flex;
+  flex-direction:column;
+  align-items:flex-start;
+  gap:10px;
+  flex:1;
+}
+
+header .header-right div{
+  text-align:center;
+  width:100%;
+}
+
+header nav{
+  display:flex;
+  gap:20px;
+  justify-content:center;
+  width:100%;
+}
+
+header nav a{
+  color:#f2ede3;
+  text-decoration:none;
+  font-weight:bold;
+  transition:0.3s;
+}
+
+header nav a:hover{
+  color:#d6c7ae;
+}
+
+header .book-button{
+  width:100%;
+  text-align:center;
+  margin-top:5px;
+}
+
+header .book-button button{
+  padding:10px 25px;
+  border:none;
+  border-radius:25px;
+  background:#e8dcc8;
+  color:#4b2e2e;
+  font-weight:bold;
+  cursor:pointer;
+}
+
+/* ===== الأقسام ===== */
+section{
+  padding:80px 20px;
+}
+
+.title{
+  text-align:center;
+  font-size:28px;
+  margin-bottom:50px;
+}
+
+/* ===== البطاقات ===== */
+.container{
+  display:flex;
+  flex-wrap:wrap;
+  justify-content:center;
+  gap:30px;
+}
+
+.card{
+  background:white;
+  width:280px;
+  border-radius:20px;
+  overflow:hidden;
+  box-shadow:0 10px 25px #704505;
+  transition:0.4s;
+}
+
+.card:hover{
+  transform:translateY(-10px);
+}
+
+.card img{
+  width:100%;
+  height:180px;
+  object-fit:cover;
+}
+
+.card-content{
+  padding:20px;
+}
+
+/* ===== قسم تواصل ===== */
+.contact{
+  background:#e8dcc8;
+  text-align:center;
+  padding:60px 20px;
+}
+
+.contact input, .contact textarea{
+  width:80%;
+  max-width:400px;
+  padding:10px;
+  margin:10px 0;
+  border-radius:10px;
+  border:1px solid #704505;
+  font-family:Arial;
+}
+
+.contact button{
+  padding:10px 25px;
+  background:#704505;
+  color:white;
+  border:none;
+  border-radius:25px;
+  cursor:pointer;
+}
+
+.contact button:hover{
+  background:#704505;
+}
+
+/* ===== الفوتر ===== */
+footer{
+  background:#704505;
+  color:white;
+  text-align:center;
+  padding:20px;
+}
+
+/* ===== موبايل ===== */
+@media(max-width:768px){
+  .container{
+    flex-direction:column;
+    align-items:center;
+  }
+  .hero{
+    padding:80px 15px;
+  }
+}
+.header-btn {
+  padding: 8px 20px;
+  border-radius: 25px;
+  background: #e8dcc8;
+  color: #4b2e2e;
+  border: none;
+  font-weight: bold;
+  cursor: pointer;
+  transition: 0.3s;
+}
+
+.header-btn:hover {
+  background: #d6c7ae;
+}
+html {
+  scroll-behavior: smooth;
+}
+/* زر الهيدر */
+.header-btn {
+  padding: 8px 20px;
+  border-radius: 25px;
+  background: #e8dcc8;
+  color: #4b2e2e;
+  border: none;
+  font-weight: bold;
+  cursor: pointer;
+  transition: 0.3s;
+}
+
+.header-btn:hover {
+  background: #d6c7ae;
+}
